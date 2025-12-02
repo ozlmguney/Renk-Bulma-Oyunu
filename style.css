@@ -1,0 +1,117 @@
+body {
+    background-color: #232323;
+    font-family: "Raleway", Sans-serif;
+    font-size: 62.5%;
+    margin: 0;
+}
+
+#container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding-top: 20px;
+}
+
+.square {
+    width: 30%;
+    padding-bottom: 30%;
+    margin: 1.66%;
+    float: left;
+    background-color: purple;
+    border-radius: 20%;
+    transition: background 0.5s;
+}
+
+.square:hover {
+    transform: scale(0.96) translateY(2px);
+    transition: transform 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    cursor: pointer;
+}
+
+h1 {
+    color: white;
+    background-color: #2C8E99;
+    font-size: 3.5em;
+    text-align: center;
+    text-transform: uppercase;
+    margin: 0;
+    padding: 10px 0;
+}
+
+#color-display {
+    display: block;
+    font-size: 2em;
+}
+
+/* stripe şerit bölümü */
+#stripe {
+    background: white;
+    height: 30px;
+    text-align: center;
+    color: black;
+    font-weight: 700;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#message {
+    text-transform: uppercase;
+    color: #2C8E99;
+    font-size: 1.5em;
+    display: inline-block;
+    width: 20%;
+}
+
+button {
+    outline: none;
+    color: #2C8E99;
+    background-color: white;
+    font-family: "Raleway", Sans-serif;
+    text-transform: uppercase;
+    font-size: 1.5em;
+    letter-spacing: 1px;
+    height: 100%;
+    transition: all 0.3s;
+}
+
+button:hover {
+    background-color: #2C8E99;
+    color: white;
+}
+
+.selected {
+    background-color: #2C8E99;
+    color: white;
+}
+
+button.mode {
+    margin: 0;
+    border: none;
+    border-left: 1px solid transparent;
+    border-right: 1px solid transparent;
+}
+
+button.mode:hover,
+button.mode.selected {
+    background-color: #2C8E99;
+    color: white;
+    border-left: 1px solid #2C8E99;
+    border-right: 1px solid #2C8E99;
+}
+
+button.mode:first-of-type {
+    border-left: none;
+}
+
+button.mode:last-of-type {
+    border-right: none;
+}
+
+button {
+    outline: none;
+    border: none;
+}
+button:focus {
+    outline: none;
+    border: none;
+}
